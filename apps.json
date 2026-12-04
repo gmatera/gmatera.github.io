@@ -65,7 +65,7 @@
   {
     "name": "Mermaid & PlantUML Diagrams – Sharp Export for Confluence",
     "slug": "mermaid-plantuml-diagrams",
-    "status": "review",
+    "status": "available",
     "icon": "assets/apps/mermaid-plantuml-diagrams.png",
     "summary": "Mermaid and PlantUML diagrams written as text in Confluence Cloud, with a full-screen live editor and sharp images in PDF and Word exports.",
     "points": [
@@ -76,6 +76,7 @@
     ],
     "pricing": "Free for up to 10 users",
     "links": [
+      {"label": "Get it on the Marketplace", "href": "https://marketplace.atlassian.com/apps/2823009266/mermaid-plantuml-diagrams-sharp-export-for-confluence?utm_source=steadyseam&utm_medium=catalog&utm_campaign=mermaid-plantuml-diagrams"},
       {"label": "Details", "href": "/mermaid-plantuml-diagrams/"},
       {"label": "User guide", "href": "/mermaid-plantuml-diagrams/user-guide.html"},
       {"label": "Security", "href": "/mermaid-plantuml-diagrams/security.html"}
