@@ -94,7 +94,9 @@
       "privacy-policy.html",
       "dpa.html",
       "terms.html",
-      "licenses.html"
+      "licenses.html",
+      "guides/mermaid-diagrams-in-confluence-cloud.html",
+      "guides/plantuml-in-confluence-cloud-without-server.html"
     ],
     "status": "available",
     "icon": "assets/apps/mermaid-plantuml-diagrams.png",
