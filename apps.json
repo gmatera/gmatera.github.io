@@ -2,6 +2,17 @@
   {
     "name": "On-Prem Git & SVN for Jira Cloud",
     "slug": "on-prem-git-svn-for-jira",
+    "pages": [
+      "",
+      "user-guide.html",
+      "security.html",
+      "privacy-policy.html",
+      "dpa.html",
+      "terms.html",
+      "guides/gitlab-self-managed-jira-cloud-behind-firewall.html",
+      "guides/subversion-svn-jira-cloud-fisheye-replacement.html",
+      "guides/jira-data-center-to-cloud-with-on-prem-gitlab-svn.html"
+    ],
     "status": "available",
     "icon": "assets/apps/on-prem-git-svn.png",
     "summary": "Commits, branches and merge requests from self-managed GitLab, and revisions from Subversion, in the Jira Cloud Development panel.",
@@ -32,6 +43,17 @@
   {
     "name": "Ops Essentials for Jira Service Management",
     "slug": "ops-essentials-for-jsm",
+    "pages": [
+      "",
+      "user-guide.html",
+      "security.html",
+      "privacy-policy.html",
+      "dpa.html",
+      "terms.html",
+      "guides/heartbeat-monitoring-cron-jobs-jira-service-management.html",
+      "guides/incident-updates-for-stakeholders-without-jira-license.html",
+      "guides/opsgenie-to-jira-service-management-standard.html"
+    ],
     "status": "available",
     "icon": "assets/apps/ops-essentials.png",
     "summary": "Heartbeat monitoring, operations reports, stakeholder updates and a long-term alert archive for Jira Service Management.",
@@ -65,6 +87,15 @@
   {
     "name": "Mermaid & PlantUML Diagrams – Sharp Export for Confluence",
     "slug": "mermaid-plantuml-diagrams",
+    "pages": [
+      "",
+      "user-guide.html",
+      "security.html",
+      "privacy-policy.html",
+      "dpa.html",
+      "terms.html",
+      "licenses.html"
+    ],
     "status": "available",
     "icon": "assets/apps/mermaid-plantuml-diagrams.png",
     "summary": "Mermaid and PlantUML diagrams written as text in Confluence Cloud, with a full-screen live editor and sharp images in PDF and Word exports.",

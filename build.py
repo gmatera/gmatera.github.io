@@ -1,4 +1,4 @@
-"""Generates index.html (brand home and app catalog) from apps.json.
+"""Generates index.html (brand home and app catalog), sitemap.xml and robots.txt from apps.json.
 
 Usage: python build.py
 To add an app, add an entry to apps.json and run the script again.
@@ -9,6 +9,7 @@ import json
 import os
 
 HERE = os.path.dirname(os.path.abspath(__file__))
+SITE_URL = 'https://steadyseam.com/'
 STATUS = {
     'available': ('Available on the Atlassian Marketplace', 'ok'),
     'review': ('In Atlassian Marketplace review', 'wait'),
@@ -146,6 +147,15 @@ def page(title, description, body):
 """
 
 
+def sitemap(apps):
+    """One sitemap for the whole domain: this site plus the pages of each app (field "pages" of apps.json)."""
+    paths = ['', 'support.html', 'privacy.html']
+    paths += [f'{app["slug"]}/{name}' for app in apps for name in app.get('pages', [])]
+    urls = ''.join(f'  <url><loc>{esc(SITE_URL + path)}</loc></url>\n' for path in paths)
+    return ('<?xml version="1.0" encoding="UTF-8"?>\n'
+            '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + urls + '</urlset>\n')
+
+
 def main():
     with open(os.path.join(HERE, 'apps.json'), encoding='utf-8') as f:
         apps = json.load(f)
@@ -236,7 +246,11 @@ def main():
 """
     with open(os.path.join(HERE, 'support.html'), 'w', encoding='utf-8', newline='\n') as f:
         f.write(page('Support · Steadyseam', 'How to get help with Steadyseam apps for Atlassian Cloud: contact, hours and what to include.', support))
-    print('index.html, privacy.html and support.html written,', len(apps), 'apps')
+    with open(os.path.join(HERE, 'sitemap.xml'), 'w', encoding='utf-8', newline='\n') as f:
+        f.write(sitemap(apps))
+    with open(os.path.join(HERE, 'robots.txt'), 'w', encoding='utf-8', newline='\n') as f:
+        f.write(f'User-agent: *\nAllow: /\n\nSitemap: {SITE_URL}sitemap.xml\n')
+    print('index.html, privacy.html, support.html, sitemap.xml and robots.txt written,', len(apps), 'apps')
 
 
 if __name__ == '__main__':
