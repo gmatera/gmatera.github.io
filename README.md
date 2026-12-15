@@ -17,3 +17,4 @@ Brand site and app catalog, published with GitHub Pages (user site `gmatera.gith
   Marketplace partner profile), `privacy.html`, `sitemap.xml` (all pages of the domain) and `robots.txt`.
 - Each app's own pages (guide, privacy policy, terms) live in the app's repository and are served under
   `/<repository-name>/`, for example `/on-prem-git-svn-for-jira/`.
+- `google7290b70d9b782c7e.html`: ownership check for Google Search Console. Do not delete it, or the verification is lost.
