@@ -139,7 +139,7 @@ def page(title, description, body):
 {body}
 </main>
 <footer><div class="wrap">
-  <p>Steadyseam is a brand of Sasso di Matera Giuseppe S.a.s. · Via Clefi 2, 20146 Milano, Italy · VAT IT13043470965 · <a href="support.html">Support</a> · <a href="privacy.html">Privacy</a></p>
+  <p>Steadyseam is a brand of Sassi di Matera Giuseppe S.a.s. · Via Clefi 2, 20146 Milano, Italy · VAT IT13043470965 · <a href="support.html">Support</a> · <a href="privacy.html">Privacy</a></p>
   <p>Atlassian, Jira and Jira Service Management are trademarks of Atlassian. GitLab is a trademark of GitLab Inc. Subversion is a trademark of the Apache Software Foundation. Steadyseam is not affiliated with or endorsed by these companies.</p>
 </div></footer>
 </body>
@@ -211,7 +211,7 @@ def main():
   <a href="mailto:support@steadyseam.com">support@steadyseam.com</a>, and you can lodge a complaint with your data
   protection authority (in Italy, the Garante per la protezione dei dati personali).</p>
   <p>Each app has its own privacy policy, linked from its page, describing the data the app processes.</p>
-  <p>Data controller: Sasso di Matera Giuseppe S.a.s., Via Clefi 2, 20146 Milano, Italy, VAT IT13043470965.</p>
+  <p>Data controller: Sassi di Matera Giuseppe S.a.s., Via Clefi 2, 20146 Milano, Italy, VAT IT13043470965.</p>
 </section>
 """
     with open(os.path.join(HERE, 'privacy.html'), 'w', encoding='utf-8', newline='\n') as f:
